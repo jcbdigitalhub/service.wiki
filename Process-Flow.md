@@ -1,23 +1,23 @@
-# Appointment
+## Appointment
 The process starts with Appointment wherein customers can call or log in for appointment.  They would just have to input their Serial  Number if the item to be repaired is serialized.   Alternatively, the Appointment User can encode details of the appointment using the Appointment Window.
 
 Each appointment will be create a Repair Estimate upon request of the customer.  
 
-# Repair Estimate
+## Repair Estimate
 The repair Estimate 
 
-# Repair Order
+## Repair Order
 
-# Job Control
+## Job Control
 
-# Material Request
+## Material Request
 
-# Job Update
+## Job Update
 
-# Quality Control
+## Quality Control
 
-# Warranty Claim
+## Warranty Claim
 
-# Insurance Claim
+## Insurance Claim
 
-# Billing and Collection
+## Billing and Collection
