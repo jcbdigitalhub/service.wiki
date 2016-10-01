@@ -16,4 +16,8 @@ The repair Estimate
 
 # Quality Control
 
+# Warranty Claim
+
+# Insurance Claim
+
 # Billing and Collection
