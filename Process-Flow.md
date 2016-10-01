@@ -8,4 +8,12 @@ The repair Estimate
 
 # Repair Order
 
-# 
+# Job Control
+
+# Material Request
+
+# Job Update
+
+# Quality Control
+
+# Billing and Collection
