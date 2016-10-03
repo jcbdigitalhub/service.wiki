@@ -3,6 +3,8 @@ The process starts with Appointment wherein customers can call or log in for app
 
 Each appointment will be create a Repair Estimate upon request of the customer.  
 
+![](http://ossph.com/files/Appointment001.PNG)
+
 ## Repair Estimate
 The repair Estimate 
 
